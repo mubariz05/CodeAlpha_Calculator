@@ -60,10 +60,11 @@ Rəng dəyişənləri faylın başındakı CSS `:root` bölməsindədir:
   --screen: #c9d9ae; /* LCD ekran fonu */
   --digit: #2b3a26; /* ekrandakı rəqəm rəngi */
 }
-```
+
 
 Bu dəyərləri dəyişməklə kalkulyatorun bütün rəng sxemini asanlıqla yeniləyə bilərsən.
 
 ## Brauzer dəstəyi
 
 Müasir bütün brauzerlərdə (Chrome, Firefox, Safari, Edge) problemsiz işləyir. Əlavə kitabxana və ya internet bağlantısı tələb olunmur — bütün kod (şriftlər istisna olmaqla) fayl daxilindədir.
+```
